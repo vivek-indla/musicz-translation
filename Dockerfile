@@ -1,6 +1,6 @@
 FROM libretranslate/libretranslate:latest
 
-ENV LT_LOAD_ONLY=en,ja,ko,es,fr,de,hi,te
+ENV LT_LOAD_ONLY=en,ja,ko,es,fr,de,hi
 
 ENV LT_THREADS=2
 
